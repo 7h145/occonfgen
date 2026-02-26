@@ -31,7 +31,7 @@ OPTIONs:
   -n|--name PROVIDERNAME	optional: a display name for this provider
   -h|--help			print this help, then exit
 
-Each option can be set via environment variable, \$APIKEY, \$BASEURL,
+Options may be set using environment variables, \$APIKEY, \$BASEURL,
 \$PROVIDER, and \$PROVIDERNAME, respectivly.
 
 An existing 'opencode.json' configuration file is read either from stdin
