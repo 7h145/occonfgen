@@ -2,7 +2,7 @@
 
 This is about creating or modifying [OpenCode](https://opencode.ai/) `opencode.json` configuration files.
 
-The OpenCode AI agent is usually able to manage its providers and API keys by itself: either use the `/connect` command or start with [`opencode auth login`](https://opencode.ai/docs/cli/#login).  OpenCode will store its providers in $XDG_CONFIG_HOME/opencode/opencode.json and its credentials in $XDG_DATA_HOME/opencode/auth.json.
+The OpenCode AI agent is usually able to manage its providers and API keys by itself: either use the [`/connect` command](https://opencode.ai/docs/tui/#connect) or start with [`opencode auth login`](https://opencode.ai/docs/cli/#login).  OpenCode will store its providers in $XDG_CONFIG_HOME/opencode/opencode.json and its credentials in $XDG_DATA_HOME/opencode/auth.json.
 
 This is well and good, but I'm in need of a non-interactive way for users to configure some [custom OpenAI compatible API](https://opencode.ai/docs/providers/#custom-provider) without just overwriting existing configuration.
 
@@ -17,7 +17,7 @@ Have a look at `occonfgen.sh --help`, it's all rather simple:
 
     ./occonfgen.sh
 
-This will write the updated or newly created `opencode.json` to stdout.  Note that [Openrouter](https://openrouter.ai/) just serves as a stand-in for some custom OpenAI compatible API you might want to configure in this example, OpenRouter it's directly supported by OpenCode (i.e. `/connect`).
+This will write the updated or newly created `opencode.json` to stdout.  Note that [Openrouter](https://openrouter.ai/) just serves as a stand-in for some custom OpenAI compatible API you might want to configure in this example, OpenRouter is directly supported by OpenCode (i.e. `/connect`).
 
 The `occonfgen.sh` script relies on the [`libocjson-1.sh`](https://github.com/7h145/occonfgen/blob/main/libocjson-1.sh) library which does all the heavy lifting using [jq](https://jqlang.org/) and [curl](https://curl.se/).  The library is arguably the star of the show here and `occonfgen.sh` is just some example code of how you may use the library.
 
