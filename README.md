@@ -6,7 +6,7 @@ The OpenCode AI agent is usually able to manage its providers and API keys by it
 
 This is well and good, but I'm in need of a non-interactive way for users to configure some [custom OpenAI compatible API](https://opencode.ai/docs/providers/#custom-provider) without just overwriting existing configuration.
 
-This is [small shell script `occonfgen.sh`](https://github.com/7h145/occonfgen/blob/main/occonfgen.sh) which does just that: it either adds or updates a given OpenAI compatible provider in `opencode.json`.  If there is no existing `opencode.json`, it generates a new one.
+This is a small [shell script `occonfgen.sh`](https://github.com/7h145/occonfgen/blob/main/occonfgen.sh) which does just that: it either adds or updates a given OpenAI compatible provider in `opencode.json`.  If there is no existing `opencode.json`, it generates a new one.
 
 Have a look at `occonfgen.sh --help`, it's all rather simple:
 
