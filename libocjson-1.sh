@@ -136,7 +136,6 @@ libocjson.update_opencodejson() {
     # basic OpenCode opencode.json configuration
     '."$schema" |= ( . // "https://opencode.ai/config.json" )'
     '| .share |= ( . // "disabled" )'
-    '| .theme |= ( . // "system" )'
     #'| .model |= ( . // $provider + "/some_default_model" )'
     #'| .small_model |= ( . // "$provider + "/some_default_small_model" )'
     #'| .disabled_providers |= ( . // [] )'
